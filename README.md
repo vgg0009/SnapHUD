@@ -1,4 +1,4 @@
-(virustotal report)
+(virustotal report)[ https://www.virustotal.com/gui/home/upload ]
 <img width="3461" height="383" alt="image" src="https://github.com/user-attachments/assets/730c0c83-ed86-431a-990b-76fc697ea940" />
 SnapHUD (v1.0)
 
