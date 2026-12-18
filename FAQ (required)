@@ -1,9 +1,25 @@
-FAQ
+Frequently Asked Questions
 
-~why doesen it work?~
-just try clicking inside the terminal window and pressing the space bar
+Why aren't the keyboard controls working?
 
-~its not doing anything~
-run the -.bat file as administrator, ie, the second option
+Click inside the terminal window to give it keyboard focus, then press the key shown on the HUD.
 
-(to be continued)
+If you have a game open, switch back to the SnapHUD terminal before using its controls.
+
+Why isn't SnapHUD doing anything?
+
+First, click inside the terminal and try pressing the space bar.
+
+If the HUD still doesn't respond, close it and try launching the .bat file again.
+
+Some optional features require administrator permissions. If a feature specifically needs them, right-click the batch file and select Run as administrator.
+
+Why does my GPU or temperature show N/A?
+
+Some hardware and drivers do not expose every measurement to Windows. SnapHUD may display N/A when it cannot obtain a reading.
+
+Is more FPS guaranteed?
+
+No. Results depend on your hardware, cooling, power settings, game and background applications.
+
+More FAQ entries are coming soon.
