@@ -1,3 +1,5 @@
+(virustotal report)
+<img width="3461" height="383" alt="image" src="https://github.com/user-attachments/assets/730c0c83-ed86-431a-990b-76fc697ea940" />
 SnapHUD (v1.0)
 
 A lightweight, single-file Windows 10/11 gaming HUD, telemetry monitor, and background optimizer packed into one plain-text .bat file. Double-click it and it auto-detects your hardware, keeps background apps out of your game's way, trims unused RAM without lag spikes, and prints a full post-game report when you quit.
