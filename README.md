@@ -16,16 +16,16 @@ QUICK START
 
 For Regular Users (No Terminal Skills Needed)
 
-Download GamingHUD.bat from this repository.
+Download snapHUD.bat from this repository.
 
-Double-click GamingHUD.bat.
+Double-click snapHUD.bat.
 
 If Windows shows a blue SmartScreen popup ("Windows protected your PC"), click More info -> Run anyway. This happens for custom .bat scripts downloaded from the internet.
 
 Play your game. Press Q (or Ctrl+C) when you're done to restore every setting and see your Post-Game Session Report.
 
 For Power Users (Optional Admin Mode)
-Right-click GamingHUD.bat -> Run as administrator if you want:
+Right-click snapHUD.bat -> Run as administrator if you want:
 
 Full priority and EcoQoS control on elevated apps
 
@@ -157,16 +157,27 @@ Read-only Windows 11 gaming tips (checks Game Mode, Game Bar background capture,
 LIVE CONTROLS AND HOTKEYS
 
 T = Trigger a manual RAM trim right now
+
 C = Toggle automatic rolling RAM cleaning ON/OFF
+
 E = Toggle EcoQoS background steering ON/OFF
+
 A = Toggle Auto-Game Mode ON/OFF
+
 B = Toggle AboveNormal priority boost on the active window
+
 H = Toggle the 0.5 ms kernel timer ON/OFF (AC / desktops only)
+
 G = Arm/disarm automatic GPU driver reset (Win+Ctrl+Shift+B)
+
 S = Cycle the app table sort order: RAM -> CPU -> FPS
+
 R = Reset all session peaks, averages, and timers
+
 P = Pause / Resume screen updates
+
 Q = Quit cleanly, restore every setting, and print the Post-Game Report
+
 
 Closing the window or pressing Ctrl+C also triggers the cleanup block.
 
