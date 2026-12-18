@@ -1,10 +1,17 @@
 Edition Naming Guide
+
 SnapHUD uses the following naming format
+
 SnapHUD [Processor Type] [GPU Type] [RAM Amount] [(Version)]
+
 Each hardware field is optional.
+
 Processor Type identifies the CPU family or generation the edition targets.
+
 GPU Type identifies the graphics hardware the edition targets.
+
 RAM Amount identifies the memory capacity the edition is tuned for.
+
 Version identifies the release. When omitted, it defaults to v1.
 
 Examples
